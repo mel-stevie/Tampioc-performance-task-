@@ -1,2 +1,2 @@
 # Tampioc-performance-task-
-Eto nahirapan Ng kontj
+Eto nahirapan Ng konti
